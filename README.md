@@ -112,3 +112,13 @@ thumbs\
 └── Additional files\
     └── install_script.iss          <-- Modernized Inno Setup 64/32-bit script
 ```
+
+<!-- latest-release:start -->
+## Latest release: 0.1
+
+Released 2026-12-16. [Release notes](https://gitlab.com/ibay770/xentientthumbnails2/-/releases/0.1)
+
+Downloads:
+- [XentientThumbnails2.zip](https://gitlab.com/api/v4/projects/90404540/packages/generic/xentientthumbnails2/0.1/XentientThumbnails2.zip)
+
+<!-- latest-release:end -->
