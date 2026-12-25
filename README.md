@@ -1,3 +1,5 @@
+<p align="left"><img src="assets/icon.png" width="96" alt="XentientThumbnails2 icon"></p>
+
 # Xentient Thumbnails Modern v2.0 (32-bit & 64-bit)
 
 A modernized, high-performance Windows Shell Extension that replaces standard file icons with real-time thumbnail previews across **Windows Explorer Details view, List view, Content view, Small Icons, Desktop, and File Dialogs**.
@@ -122,3 +124,5 @@ Downloads:
 - [XentientThumbnails2.zip](https://gitlab.com/api/v4/projects/90404540/packages/generic/xentientthumbnails2/0.1/XentientThumbnails2.zip)
 
 <!-- latest-release:end -->
+
+**Mirrors:** [GitHub](https://github.com/testednation/XentientThumbnails2) · [GitLab](https://gitlab.com/ibay770/xentientthumbnails2) · [GitFlic](https://gitflic.ru/project/ibay770/xentientthumbnails2)
